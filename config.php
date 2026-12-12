@@ -1,6 +1,6 @@
 <?php
 
-const ROOT = 'http://192.168.10.150/html/knftv/';
+const ROOT = 'https://knftv.kodinerds.net/';
 const WEB = 'web.php';
 const DATA = 'data/';
 const BADASS = 'badass/';
@@ -8,7 +8,7 @@ const BADASS = 'badass/';
 const TITLE = 'Kodinerds freeTV Announcement Service';
 const EXPIRE = 28800;                # 8 Hours (in seconds)
 const MAX_BC_DIFF = 600;             # max Time diff between announcements of same channel in seconds
-                                        # to handle this as same broadcast
+                                     # to handle this as same broadcast
 const CACHE = 'cache/';              # Image cache
 const IMAGE_NAME = 'icon';           # Image name
 const MAX_X = 1280;                  # Image width

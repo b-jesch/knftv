@@ -8,6 +8,10 @@ if (!(isset($json_request['id'], $json_request['nickname']))) {
     header('HTTP/1.0 403 Forbidden', true, 403);
     exit;
 }
+
+if (!is_dir(CACHE)) mkdir(CACHE);
+if (!is_dir(DATA)) mkdir(DATA);
+
 switch($json_request['command']) {
     case 'add':
         $json = $json_request['broadcast'];
@@ -104,7 +108,6 @@ switch($json_request['command']) {
                 $response = ['result' => 'ok', 'code' => 30118, 'items' => array(basename($file))];
             } else {
                 $response = ['result' => 'ok', 'code' => 30112, 'items' => array(basename($file))];
-
             }
         }
 
@@ -123,11 +126,8 @@ switch($json_request['command']) {
         foreach($files as $file=>$content) {
             $xml = simplexml_load_file(DATA.$content);
             if ($xml->id != $json_request['id']) continue;
-            array_push($items, array('File' => $content,
-                                            'Title' => strval($xml->Title),
-                                            'ChannelName' => strval($xml->ChannelName),
-                                            'Date' => strval($xml->Date),
-                                            'Icon' => strval($xml->Icon)));
+            $items[] = array('File' => $content, 'Title' => strval($xml->Title), 'ChannelName' => strval($xml->ChannelName),
+                'Date' => strval($xml->Date), 'Icon' => strval($xml->Icon));
         }
         if (empty($items)) {
             $response = ['result' => 'ok', 'code' => 30116, 'items' => $items];
