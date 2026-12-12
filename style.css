@@ -1,0 +1,84 @@
+* {
+    font-family: Verdana, Arial, Helvetia, sans-serif;
+    font-size: 14px;
+}
+
+h3 {
+    font-family: "Open Sans Condensed", serif;
+    font-size: 24px;
+    margin: 0 10px 5px 10px;
+    width: 100%;
+    color: #6f2929;
+}
+
+h4 {
+    font-family: "Open Sans Condensed", serif;
+    font-size: 20px;
+    margin: 0 10px 5px 10px;
+    width: 100%;
+    color: #6f2929;
+}
+
+h5 {
+    font-family: "Open Sans Condensed", serif;
+    font-size: 16px;
+    margin: 0 10px 5px 10px;
+    color: #6f2929;
+}
+
+hr {
+    width: 95%;
+    margin: 10px auto;
+    border: none;
+    border-top: 1px dotted grey;
+}
+
+a {
+    font-family: "Open Sans Condensed", serif;
+    font-size: 1.2em;
+    color: #6f2a2a;
+    padding: 0 0.6ex 0 0.6ex;
+}
+
+.wrapper {
+    margin: 0 auto;
+    width: 95%;
+}
+
+.item {
+    float: left;
+    display: block;
+    margin-bottom: 10px;
+    background-color: #fffbf8;
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.bc_image {
+    max-width: 300px;
+    max-height: 240px;
+    margin: 0 auto;
+    border: 1px dotted grey;
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    display: block;
+}
+
+.pic {
+    margin-right: 10px;
+    margin-bottom: 10px;
+    width: 320px;
+    float: left;
+    display: inline-block;
+}
+
+.text {
+    display: table-cell;
+}
+
+.final {
+    margin-left: 10px;
+    font-weight: bold;
+    clear: both;
+}
