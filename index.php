@@ -1,5 +1,7 @@
 <?php
+
 require 'config.php';
+global $channels;
 
 $request = json_decode(file_get_contents('php://input'));
 $json_request = json_decode($request ?? '', true);
