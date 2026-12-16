@@ -23,7 +23,7 @@ foreach ($bc_files as $file) {
     if (intval($xml->uTime) < intval(time())) continue;
 
     $dow = intval(date('w', intval($xml->uTime)));
-    echo '[*][size=12]'.$day[$dow].', '.ger_tf($xml->Date,DTF).' auf '.$xml->ChannelName.': '.$xml->Title.'[/size]'.PHP_EOL;
+    echo '[*][size=14]'.$day[$dow].', '.ger_tf($xml->Date,DTF).' auf '.$xml->ChannelName.': '.$xml->Title.'[/size]'.PHP_EOL;
     $broadcast = $xml->Broadcasts->Broadcast;
     $broadcasts = json_decode(json_encode((array) $broadcast), true);
     if (!empty($broadcasts)) {
