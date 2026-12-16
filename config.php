@@ -2,6 +2,7 @@
 
 const ROOT = 'https://knftv.kodinerds.net/';
 const WEB = 'web.php';
+const BBC = 'nerds.php';
 const DATA = 'data/';
 const BADASS = 'badass/';
 

@@ -46,6 +46,7 @@ echo '[/list]'.PHP_EOL;
 
 echo '[b]Die aufgeführten Sendungen wurden empfohlen von: @' .implode(', @', array_unique($all_users)). ' [/b]' .PHP_EOL.PHP_EOL;
 echo "Updated content available at [url='".ROOT.WEB."']<?php echo TITLE; ?>[/url]. ";
+echo "Content ready for providing into forums (BBCode) you'll find at [url='".ROOT.BBC."']<?php echo ROOT.BBC; ?>[/url]. ";
 echo 'You all are invited to create content using the ';
 echo "[url='https://www.kodinerds.net/index.php/Thread/68521-RELEASE-KNFTV-Announcer-TV-Tipps-aus-dem-freeTV-von-der-Kodinerds-Community-f%C3%BCr/']\"Kodinerds freeTV Announcer\"[/url] Addon on your Kodi. [b]Be an active part of the Community![/b]";
 echo '</pre>' .PHP_EOL;
